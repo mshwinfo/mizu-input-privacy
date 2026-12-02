@@ -1,0 +1,136 @@
+{
+ "note": "謎之輸入法 AI 選字 NPU 測試模型（鴻蒙 MindSpore Lite .ms）。每個檔切成 90MB 的 part，依序接起來；整檔與每塊都有 SHA-256。",
+ "source": "Qwen/Qwen2.5-0.5B（Apache-2.0，© Alibaba Cloud），轉成固定輸入長度 32 的 MindSpore Lite 格式（converter_lite 2.3.1），沒有重新訓練。",
+ "license": "Apache-2.0",
+ "seq_len": 32,
+ "pad_id": 151643,
+ "models": {
+  "q32_fp16.ms": {
+   "bytes": 1260783504,
+   "sha256": "2563ec85d24eba97f124169226fd7ad8831cf6d87d090c401ea4d5bb830f7446",
+   "parts": [
+    {
+     "name": "q32_fp16.ms.part00",
+     "bytes": 90000000,
+     "sha256": "207f89b8dcf5254255fee78e755617c75b23e2b4c995a5145596189670dcece1"
+    },
+    {
+     "name": "q32_fp16.ms.part01",
+     "bytes": 90000000,
+     "sha256": "c781788676901595da55fde52ae90953cddbb529c68cf1fa7b47f924189ff5db"
+    },
+    {
+     "name": "q32_fp16.ms.part02",
+     "bytes": 90000000,
+     "sha256": "5a5bab3bd865ba5374da4ce2d2996dcf3ec59322cd668c757c12867c6016908d"
+    },
+    {
+     "name": "q32_fp16.ms.part03",
+     "bytes": 90000000,
+     "sha256": "7ab7fd813db8383ce8816e9f50b6bd0f5ade5fecfe2e635971484e8b8bcfd36c"
+    },
+    {
+     "name": "q32_fp16.ms.part04",
+     "bytes": 90000000,
+     "sha256": "5620162920fa930cef0357218ea7b58601334f71a857a3a1da955ba748ec4e7b"
+    },
+    {
+     "name": "q32_fp16.ms.part05",
+     "bytes": 90000000,
+     "sha256": "6f526aa1a96c53399e4f7d0b2eed5f7c994fbd4abe5103e3ee8b8297181d711f"
+    },
+    {
+     "name": "q32_fp16.ms.part06",
+     "bytes": 90000000,
+     "sha256": "aa6a876210126da5abcbcc4fc07d1a05bf6cbbe518ae8ddab4dadfe5319e507c"
+    },
+    {
+     "name": "q32_fp16.ms.part07",
+     "bytes": 90000000,
+     "sha256": "dbb30579922820d003064186b3beab3b0851e9bdf0ebc0a30bec7b157551087b"
+    },
+    {
+     "name": "q32_fp16.ms.part08",
+     "bytes": 90000000,
+     "sha256": "91dc82e0b12df6ae5db194326905bd428bfaac7f7ea2b95770b322c30a735b17"
+    },
+    {
+     "name": "q32_fp16.ms.part09",
+     "bytes": 90000000,
+     "sha256": "0090f88dffc65e9e6847da0bda48c59316cf9eb162956f12d3bf093894ad3a78"
+    },
+    {
+     "name": "q32_fp16.ms.part10",
+     "bytes": 90000000,
+     "sha256": "04da32af09e6c42bf9b94263c1dbf11cf4512724d759666c65fcc9aaf70a187b"
+    },
+    {
+     "name": "q32_fp16.ms.part11",
+     "bytes": 90000000,
+     "sha256": "03ea13dc9931924fdc0b10147602a7fc9b8a3dcca2d8193588e26106b9379d91"
+    },
+    {
+     "name": "q32_fp16.ms.part12",
+     "bytes": 90000000,
+     "sha256": "361cb8516aff0c2b83b47942399afa2ed74572d3189de7e13f7207aaec86a166"
+    },
+    {
+     "name": "q32_fp16.ms.part13",
+     "bytes": 90000000,
+     "sha256": "9efa80c96f1a32e42b0f8189a3613640955bae4f03f4079bae21478cef985396"
+    },
+    {
+     "name": "q32_fp16.ms.part14",
+     "bytes": 783504,
+     "sha256": "4c5d333564833541cc8621296370661fdbf399db9752738f6a0d56906c3ca424"
+    }
+   ]
+  },
+  "q32_w8.ms": {
+   "bytes": 647914576,
+   "sha256": "1f5ff5f69a94b67f6b243a38ae1ae9e0b6703e78248e1b8fe507c545f6e694a4",
+   "parts": [
+    {
+     "name": "q32_w8.ms.part00",
+     "bytes": 90000000,
+     "sha256": "fbae0d3f5c84cd52ec9fcc66e9d5ef74899db9e3854b761568b45714950be915"
+    },
+    {
+     "name": "q32_w8.ms.part01",
+     "bytes": 90000000,
+     "sha256": "b5c12d97087853118c2db12462173322250fd101d20d6ceb3a86bb56bf448b81"
+    },
+    {
+     "name": "q32_w8.ms.part02",
+     "bytes": 90000000,
+     "sha256": "d9c744a0754495df8d263c9717ba5749ca64c19cbea53569b3fde8dfb1d35521"
+    },
+    {
+     "name": "q32_w8.ms.part03",
+     "bytes": 90000000,
+     "sha256": "6bd5c41f453bf7d16481709dc3955552c65060824e07b9e9beb0e7b7a4fe9499"
+    },
+    {
+     "name": "q32_w8.ms.part04",
+     "bytes": 90000000,
+     "sha256": "6c6d75291c43613f654599c2ebb3322685003506695ec33e9f3c755608564fc0"
+    },
+    {
+     "name": "q32_w8.ms.part05",
+     "bytes": 90000000,
+     "sha256": "d225fdf024d4ee8522b6342ac7856efb5d7dde9f4431c3b3129d87d8ea3889fc"
+    },
+    {
+     "name": "q32_w8.ms.part06",
+     "bytes": 90000000,
+     "sha256": "34154a2e00ad867b0629cfc545a840b39c920d64ccc97649f95c0cc61c2d3d54"
+    },
+    {
+     "name": "q32_w8.ms.part07",
+     "bytes": 17914576,
+     "sha256": "16bc84bda7adc1ebcd3639d77795ea9b6b4a796b3f2b46d89195601768d7ee55"
+    }
+   ]
+  }
+ }
+}
