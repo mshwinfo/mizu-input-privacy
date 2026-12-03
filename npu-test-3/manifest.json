@@ -1,0 +1,114 @@
+{
+ "note": "謎之輸入法 AI 選字 NPU 測試模型第三版（鴻蒙 MindSpore Lite，分段）。每 90MB 一個 part，依序接起來；整檔與每塊都有 SHA-256。",
+ "source": "Qwen/Qwen2.5-0.5B（Apache-2.0，© Alibaba Cloud），改寫成 NPU 支援的運算、切成 7 段（6 段各 4 層＋字表），各段轉成 MindSpore Lite fp16（converter_lite 2.3.1），權重沒有重新訓練。",
+ "license": "Apache-2.0",
+ "seq_len": 32,
+ "pad_id": 151643,
+ "format": "開頭 8 bytes 'MIZUSEG1'、uint32 段數、uint32 保留，接著每段 uint64 位移＋uint64 大小（little-endian），每段 4096 對齊；每段是一個 .ms。",
+ "segments": [
+  {
+   "offset": 4096,
+   "bytes": 130377192
+  },
+  {
+   "offset": 130383872,
+   "bytes": 130377192
+  },
+  {
+   "offset": 260763648,
+   "bytes": 130377192
+  },
+  {
+   "offset": 391143424,
+   "bytes": 130377192
+  },
+  {
+   "offset": 521523200,
+   "bytes": 130377192
+  },
+  {
+   "offset": 651902976,
+   "bytes": 130377192
+  },
+  {
+   "offset": 782282752,
+   "bytes": 272289360
+  }
+ ],
+ "inputs": {
+  "x": "[1,1,32,896] 嵌入（第一段）／前一段的輸出",
+  "t": "[1,1,31,896] 下一個 token 的嵌入（最後一段）"
+ },
+ "output": {
+  "y": "[1,1,32,896]（第 0～5 段）",
+  "lp": "[1,1,31,1]（最後一段）"
+ },
+ "models": {
+  "q3_fp16.bin": {
+   "bytes": 1054572112,
+   "sha256": "d52453de0b68b728fa00e4a776f789996791291568d9759b11ac4481a4523db8",
+   "parts": [
+    {
+     "name": "q3_fp16.bin.part00",
+     "bytes": 90000000,
+     "sha256": "c6d9223cce019113fd6bb944cd2372be024f42bc0ebccdcfb995e00ffb1b7225"
+    },
+    {
+     "name": "q3_fp16.bin.part01",
+     "bytes": 90000000,
+     "sha256": "24be54d79f93923057aca4a192c5d66f1c7427960b7f8e4016155f3b81f25415"
+    },
+    {
+     "name": "q3_fp16.bin.part02",
+     "bytes": 90000000,
+     "sha256": "931f7f1ab449b4e46d14bd418412a1e569e9a2b68b1206da6509ea056fd0fcfa"
+    },
+    {
+     "name": "q3_fp16.bin.part03",
+     "bytes": 90000000,
+     "sha256": "894497119573b881fb137e25b1c5f6411a543dbcdd81ec562b93ef6a87ec74d9"
+    },
+    {
+     "name": "q3_fp16.bin.part04",
+     "bytes": 90000000,
+     "sha256": "49371a500e92dcd2a67e676185a3df2d3b1d36458d72d0275002de280226ecab"
+    },
+    {
+     "name": "q3_fp16.bin.part05",
+     "bytes": 90000000,
+     "sha256": "9df65c3a49bb36150bfb82e08bdbaff3e1b4553fa637d4bcaf34436f54662591"
+    },
+    {
+     "name": "q3_fp16.bin.part06",
+     "bytes": 90000000,
+     "sha256": "ae57dde566e18a487d2f90688fd3b431ca8c1d19a5390eb10b02c8696fd6c991"
+    },
+    {
+     "name": "q3_fp16.bin.part07",
+     "bytes": 90000000,
+     "sha256": "84b77e4b891147885f05cf89ef17e82e29222c1e9b20376a0bf22a7fd315b7ff"
+    },
+    {
+     "name": "q3_fp16.bin.part08",
+     "bytes": 90000000,
+     "sha256": "c9c70a67ef6cd061db5a4de2155851b670423c6c763843dd5b2fca476972b272"
+    },
+    {
+     "name": "q3_fp16.bin.part09",
+     "bytes": 90000000,
+     "sha256": "c189cf1efb6fe95c6f3b7443e595275e615985b3c199100c91979569a3534b28"
+    },
+    {
+     "name": "q3_fp16.bin.part10",
+     "bytes": 90000000,
+     "sha256": "7d884ffdba308ceb482dc670ce619945605b254bf9b55b73d7173b57b7b14f1d"
+    },
+    {
+     "name": "q3_fp16.bin.part11",
+     "bytes": 64572112,
+     "sha256": "233e0f5a02a90ba63c2190cfe9cd9e7a3ed0ae097ee57071fc7335ae2f9f2a8c"
+    }
+   ]
+  }
+ }
+}
