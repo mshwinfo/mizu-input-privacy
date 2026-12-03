@@ -1,0 +1,82 @@
+{
+ "note": "謎之輸入法 AI 選字 NPU 測試模型第二版（鴻蒙 MindSpore Lite .ms）。每個檔切成 90MB 的 part，依序接起來；整檔與每塊都有 SHA-256。",
+ "source": "Qwen/Qwen2.5-0.5B（Apache-2.0，© Alibaba Cloud），改寫成 NPU 支援的運算後轉成固定長度 32 的 MindSpore Lite 格式（converter_lite 2.3.1），權重沒有重新訓練。",
+ "license": "Apache-2.0",
+ "seq_len": 32,
+ "pad_id": 151643,
+ "inputs": {
+  "x": "[1,1,32,896] 每個 token 的嵌入（token_embd）",
+  "t": "[1,1,31,896] 下一個 token 的嵌入"
+ },
+ "output": {
+  "lp": "[1,1,31,1] 每個位置預測下一個 token 的 log 機率"
+ },
+ "models": {
+  "q2_fp16.ms": {
+   "bytes": 1054442068,
+   "sha256": "597b410d9f55b9e2280d8e4a7c93552cddad6cfc57f6a7b130b252c3c862668b",
+   "parts": [
+    {
+     "name": "q2_fp16.ms.part00",
+     "bytes": 90000000,
+     "sha256": "269a2bef9122f98149fe72f33aedb7fc753ab2bd1f2d9a4c5978fd04f3e41678"
+    },
+    {
+     "name": "q2_fp16.ms.part01",
+     "bytes": 90000000,
+     "sha256": "fa425d62ba3d00f37ca530febbffaa426be0793454c6b3594fc7cfb0b6a1df98"
+    },
+    {
+     "name": "q2_fp16.ms.part02",
+     "bytes": 90000000,
+     "sha256": "0a0206393733682feda51c4635a41dd021f76e75f5c3e4c31e9baa221f1a8f9f"
+    },
+    {
+     "name": "q2_fp16.ms.part03",
+     "bytes": 90000000,
+     "sha256": "a935dab15615d422546b4b12bae9078d2ede07fdeb9948f82fd2eeb9e62d5d68"
+    },
+    {
+     "name": "q2_fp16.ms.part04",
+     "bytes": 90000000,
+     "sha256": "86c291c075aedde8e1dfb8be181aefcbb108b5444b3e3cff7ce8fb62930b1427"
+    },
+    {
+     "name": "q2_fp16.ms.part05",
+     "bytes": 90000000,
+     "sha256": "61410e5285755f133c8c21e2dd91c63869dd38d2b8cf9bc4ce7eb16004214654"
+    },
+    {
+     "name": "q2_fp16.ms.part06",
+     "bytes": 90000000,
+     "sha256": "a0c7d0080a1e0a2b52529938783016a2f83d2d92bee9c4c63446bd8eafc6db54"
+    },
+    {
+     "name": "q2_fp16.ms.part07",
+     "bytes": 90000000,
+     "sha256": "b70314e48057f92213970766685844e669494764a15f4c000795f929cc8bc6e1"
+    },
+    {
+     "name": "q2_fp16.ms.part08",
+     "bytes": 90000000,
+     "sha256": "79547ed861899f44359e9a5d5042cecdc40ba1b0a3df1ebb55678842349c4e05"
+    },
+    {
+     "name": "q2_fp16.ms.part09",
+     "bytes": 90000000,
+     "sha256": "f02d23da864e08d5ed442392150981a9436bc99038244ffbb41c33111884321c"
+    },
+    {
+     "name": "q2_fp16.ms.part10",
+     "bytes": 90000000,
+     "sha256": "0b06017e607210d20101af4950e742b49fd1efb8bd802bc5c7c0df3ba1b7819b"
+    },
+    {
+     "name": "q2_fp16.ms.part11",
+     "bytes": 64442068,
+     "sha256": "da6fc421ee5438b8d5f60b724c0262ff59c99f154463898c4abec45078807a6b"
+    }
+   ]
+  }
+ }
+}
