@@ -1,0 +1,120 @@
+{
+ "note": "謎之輸入法 AI 選字 NPU 測試模型第四版（鴻蒙 MindSpore Lite，分 10 段）。每 90MB 一個 part，依序接起來；整檔與每塊都有 SHA-256。",
+ "source": "Qwen/Qwen2.5-0.5B（Apache-2.0，© Alibaba Cloud），改寫成 NPU 支援的運算、切成 10 段（6 段各 4 層＋字表 4 小段），各段轉成 MindSpore Lite fp16（converter_lite 2.3.1），權重沒有重新訓練。",
+ "license": "Apache-2.0",
+ "seq_len": 32,
+ "pad_id": 151643,
+ "format": "開頭 8 bytes 'MIZUSEG1'、uint32 段數、uint32 保留，接著每段 uint64 位移＋uint64 大小（little-endian），每段 4096 對齊；每段是一個 .ms。",
+ "segments": [
+  {
+   "offset": 4096,
+   "bytes": 130377192
+  },
+  {
+   "offset": 130383872,
+   "bytes": 130377192
+  },
+  {
+   "offset": 260763648,
+   "bytes": 130377192
+  },
+  {
+   "offset": 391143424,
+   "bytes": 130377192
+  },
+  {
+   "offset": 521523200,
+   "bytes": 130377192
+  },
+  {
+   "offset": 651902976,
+   "bytes": 130377192
+  },
+  {
+   "offset": 782282752,
+   "bytes": 68079096
+  },
+  {
+   "offset": 850362368,
+   "bytes": 68079096
+  },
+  {
+   "offset": 918441984,
+   "bytes": 68079096
+  },
+  {
+   "offset": 986521600,
+   "bytes": 68079096
+  }
+ ],
+ "layers": "第 0～5 段：輸入 x [1,1,32,896] → 輸出 y [1,1,32,896]（下一段的 x）",
+ "head": "第 6～9 段：輸入 x（第 5 段輸出）、t [1,1,31,896] → 輸出 [1,1,31,17]＝8 塊字表各自的 max、Σexp(logit−max)、目標 logit；lp＝目標 logit − logsumexp（合併 4 小段）",
+ "models": {
+  "q4_fp16.bin": {
+   "bytes": 1054600696,
+   "sha256": "b98bbb6a5fdefd82dba94abfed9bb356e74d14453ff85e3df191126458faf860",
+   "parts": [
+    {
+     "name": "q4_fp16.bin.part00",
+     "bytes": 90000000,
+     "sha256": "fdb2b3442cda7fe98075a3cd55aca474c6ace9a1547a2bf06c66088965a24826"
+    },
+    {
+     "name": "q4_fp16.bin.part01",
+     "bytes": 90000000,
+     "sha256": "24be54d79f93923057aca4a192c5d66f1c7427960b7f8e4016155f3b81f25415"
+    },
+    {
+     "name": "q4_fp16.bin.part02",
+     "bytes": 90000000,
+     "sha256": "931f7f1ab449b4e46d14bd418412a1e569e9a2b68b1206da6509ea056fd0fcfa"
+    },
+    {
+     "name": "q4_fp16.bin.part03",
+     "bytes": 90000000,
+     "sha256": "894497119573b881fb137e25b1c5f6411a543dbcdd81ec562b93ef6a87ec74d9"
+    },
+    {
+     "name": "q4_fp16.bin.part04",
+     "bytes": 90000000,
+     "sha256": "49371a500e92dcd2a67e676185a3df2d3b1d36458d72d0275002de280226ecab"
+    },
+    {
+     "name": "q4_fp16.bin.part05",
+     "bytes": 90000000,
+     "sha256": "9df65c3a49bb36150bfb82e08bdbaff3e1b4553fa637d4bcaf34436f54662591"
+    },
+    {
+     "name": "q4_fp16.bin.part06",
+     "bytes": 90000000,
+     "sha256": "ae57dde566e18a487d2f90688fd3b431ca8c1d19a5390eb10b02c8696fd6c991"
+    },
+    {
+     "name": "q4_fp16.bin.part07",
+     "bytes": 90000000,
+     "sha256": "84b77e4b891147885f05cf89ef17e82e29222c1e9b20376a0bf22a7fd315b7ff"
+    },
+    {
+     "name": "q4_fp16.bin.part08",
+     "bytes": 90000000,
+     "sha256": "1c35e84285fca029ff54c6fc78c23e83caa6d66c003c774d7e976b33b2a5e979"
+    },
+    {
+     "name": "q4_fp16.bin.part09",
+     "bytes": 90000000,
+     "sha256": "51eaac72a3edfe8393f63073aa78c9f90d85f443d7f4f30731b574cbf0e827af"
+    },
+    {
+     "name": "q4_fp16.bin.part10",
+     "bytes": 90000000,
+     "sha256": "a54fc1558b3d4a97127b96f4cccf38648dfa1ac819fa729647c0d88b97b5da8d"
+    },
+    {
+     "name": "q4_fp16.bin.part11",
+     "bytes": 64600696,
+     "sha256": "e1e5649dbf8db93bf04e1b72982c62895760be7cc705e005233c74ed75499e72"
+    }
+   ]
+  }
+ }
+}
