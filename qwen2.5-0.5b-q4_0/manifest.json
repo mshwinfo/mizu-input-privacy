@@ -1,0 +1,33 @@
+{
+ "note": "謎之輸入法 AI 選字模型的備援下載點（主要來源是 HuggingFace）。每 90MB 一個 part，依序接起來就是原檔；整檔與每塊都有 SHA-256。",
+ "source": "Qwen/Qwen2.5-0.5B（Apache-2.0，© Alibaba Cloud）的 GGUF Q4_0，取自 https://huggingface.co/mradermacher/Qwen2.5-0.5B-GGUF （commit 87d752690ccba5de5aa9eb4045cc0e930899b0ef 的 Qwen2.5-0.5B.Q4_0.gguf），沒有修改。",
+ "license": "Apache-2.0",
+ "models": {
+  "qwen2.5-0.5b-q4_0.gguf": {
+   "bytes": 352154976,
+   "sha256": "92bf6febf6d5f2f5e11634ab5f69c2f4de79d9163d248b0cbf269e2987bf57e1",
+   "parts": [
+    {
+     "name": "qwen2.5-0.5b-q4_0.gguf.part00",
+     "bytes": 90000000,
+     "sha256": "913e01565aa258b991b6a9a76383111ab45c3d1bb4426b14609169c9c4d13cf7"
+    },
+    {
+     "name": "qwen2.5-0.5b-q4_0.gguf.part01",
+     "bytes": 90000000,
+     "sha256": "3fabc40a723fe1ac38ac7fc98fc76096bfa6b4b9233ddeb57aa0d07866f2636e"
+    },
+    {
+     "name": "qwen2.5-0.5b-q4_0.gguf.part02",
+     "bytes": 90000000,
+     "sha256": "34fdee3453838ee9faadf732d2175fc59831f30a466f2eaa6ca0988f55ab0fe2"
+    },
+    {
+     "name": "qwen2.5-0.5b-q4_0.gguf.part03",
+     "bytes": 82154976,
+     "sha256": "af927e423a33888ae545ece8046bfca5c6d7196189d9dd07427f3657444b0f16"
+    }
+   ]
+  }
+ }
+}
