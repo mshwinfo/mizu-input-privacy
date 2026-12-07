@@ -65,12 +65,12 @@
 <body>
 <div class="wrap">
   <h1>謎之輸入法</h1>
-  <p class="updated">隱私政策 Privacy Policy ・ 最後更新日期 Last updated：2026-12-05</p>
+  <p class="updated">隱私政策 Privacy Policy ・ 最後更新日期 Last updated：2026-12-07</p>
   <p class="nav"><span>隱私政策</span><a href="faq.html">常見問題 Q&amp;A</a></p>
 
   <span class="lang-badge">繁體中文</span>
   <h2>總覽</h2>
-  <p>謎之輸入法（以下稱「本輸入法」）尊重並保護使用者隱私。本輸入法的<strong>打字輸入</strong>核心功能為<strong>完全離線</strong>運作，<strong>不會收集、不會上傳、不會分享</strong>您鍵入的任何文字。本輸入法另提供<strong>語音輸入</strong>這項<strong>選用</strong>功能，僅在您主動點擊語音輸入按鍵時才會啟用，啟用時會將您的語音上傳至華為雲端進行辨識（詳見下方「關於語音輸入」）。選用的<strong>AI 選字</strong>功能使用您自己下載、在主程式匯入的模型檔，計算全在手機上（詳見下方「關於 AI 選字」）。本輸入法<strong>未宣告網路權限</strong>，除語音輸入由系統語音服務連網辨識外，不會傳送任何資料。主程式首次啟動時會顯示本政策摘要，需您同意後才能繼續使用。</p>
+  <p>謎之輸入法（以下稱「本輸入法」）尊重並保護使用者隱私。本輸入法的<strong>打字輸入</strong>核心功能為<strong>完全離線</strong>運作，<strong>不會收集、不會上傳、不會分享</strong>您鍵入的任何文字。本輸入法另提供<strong>語音輸入</strong>這項<strong>選用</strong>功能，僅在您主動點擊語音輸入按鍵時才會啟用，啟用時會將您的語音上傳至華為雲端進行辨識（詳見下方「關於語音輸入」）。本輸入法<strong>未宣告網路權限</strong>，除語音輸入由系統語音服務連網辨識外，不會傳送任何資料。主程式首次啟動時會顯示本政策摘要，需您同意後才能繼續使用。</p>
 
   <h2>我們不做的事</h2>
   <ul>
@@ -89,11 +89,9 @@
     <li>若您不希望語音內容經由網路傳送，請不要使用語音輸入按鍵；不使用此功能時，本輸入法不會存取麥克風。</li>
   </ul>
 
-  <h2>關於 AI 選字（實驗，預設關閉）</h2>
+  <h2>關於 AI 選字</h2>
   <ul>
-    <li>開啟後，注音打完停一下，手機上的千問 Qwen2.5-0.5B 小模型會在輸入法列出的同音候選裡，挑最通順的那一個排到第一（第一個候選可能會換掉）；也可以按「AI 糾錯」讓它逐字在同音字詞裡找更通順的寫法。它只排序候選、<strong>不會產生新的文字</strong>，送出的字由您選定。</li>
-    <li>本輸入法不連網：模型（約 352 MB）由您自己用瀏覽器下載（主程式「AI 選字模型」的按鈕會開啟瀏覽器前往 HuggingFace 的固定版本），再在主程式按「匯入模型檔」選取；匯入時驗證檔案大小與 SHA-256，存在本機、鍵盤與主程式共用的私有空間。</li>
-    <li>之後的計算完全在您的手機上進行：候選句與游標前同一段最多 20 個字（讓選字參考前文；密碼欄不讀）只交給手機上的模型計算，不會傳送出去，也不會記錄。可隨時在 ⚙ 刪除模型、關閉功能。</li>
+    <li>鴻蒙版目前不提供 AI 選字與 AI 糾錯（2.0.0 起依應用市場審核要求移除）；日後若恢復，會先更新本政策。</li>
   </ul>
 
   <h2>儲存在您裝置本機的資料</h2>
@@ -114,7 +112,7 @@
     <li><strong>剪貼簿存取</strong>：僅於您主動複製／貼上時使用，內容不離開裝置</li>
     <li><strong>相簿存取</strong>：僅於您點擊「選擇底圖」時透過系統選擇器挑選單張圖片（可先選相簿目錄縮小範圍），不會批次讀取或掃描您的相片內容</li>
     <li><strong>麥克風存取</strong>：僅於您主動點擊語音輸入按鍵時使用，用於將語音上傳華為雲端辨識為文字；不使用語音輸入功能時不會擷取麥克風</li>
-    <li><strong>網路</strong>：本輸入法未宣告網路權限（ohos.permission.INTERNET）。語音輸入的連網由系統語音服務處理；AI 選字模型由您自己用瀏覽器下載後匯入</li>
+    <li><strong>網路</strong>：本輸入法未宣告網路權限（ohos.permission.INTERNET）。語音輸入的連網由系統語音服務處理</li>
   </ul>
 
   <h2>關於「完整體驗模式」</h2>
@@ -133,7 +131,7 @@
 
   <span class="lang-badge">English</span>
   <h2>Overview</h2>
-  <p>mizu input (&ldquo;the IME&rdquo;) respects and protects user privacy. The IME's core <strong>typing</strong> functionality operates <strong>fully offline</strong> and does <strong>not collect, upload, or share</strong> anything you type. The IME also offers an <strong>optional Voice Input</strong> feature that only activates when you actively tap the voice input button; when used, it uploads your speech to Huawei's cloud for recognition (see "About Voice Input" below). The optional <strong>AI candidate ranking</strong> feature uses a model file you download yourself and import in the main app; all computation stays on your phone (see "About AI candidate ranking" below). The IME <strong>declares no network permission</strong> and transmits no data, apart from Voice Input handled by the system speech service. The main app shows a summary of this policy on first launch and requires your consent before you can continue.</p>
+  <p>mizu input (&ldquo;the IME&rdquo;) respects and protects user privacy. The IME's core <strong>typing</strong> functionality operates <strong>fully offline</strong> and does <strong>not collect, upload, or share</strong> anything you type. The IME also offers an <strong>optional Voice Input</strong> feature that only activates when you actively tap the voice input button; when used, it uploads your speech to Huawei's cloud for recognition (see "About Voice Input" below). The IME <strong>declares no network permission</strong> and transmits no data, apart from Voice Input handled by the system speech service. The main app shows a summary of this policy on first launch and requires your consent before you can continue.</p>
 
   <h2>What we do NOT do</h2>
   <ul>
@@ -152,11 +150,9 @@
     <li>If you do not want your voice sent over the network, simply don't use the voice input button — when unused, the IME never accesses the microphone.</li>
   </ul>
 
-  <h2>About AI candidate ranking (experimental, off by default)</h2>
+  <h2>About AI candidate ranking</h2>
   <ul>
-    <li>When enabled, after you pause typing Zhuyin, a small on-device Qwen2.5-0.5B model reorders the homophone candidates the IME already lists, moving the most natural one to first place (the first candidate may change); you can also tap "AI fix" to let it pick better homophones character by character. It only ranks candidates and <strong>never generates new text</strong>; you choose what is entered.</li>
-    <li>The IME does not go online: you download the model (about 352 MB) yourself with your browser (the button under "AI model" in the main app opens a pinned version on HuggingFace), then tap "Import model file" in the main app. The file is verified by size and SHA-256 and stored in private storage shared only by the keyboard and the main app.</li>
-    <li>All computation then happens on your phone: candidate sentences and up to 20 characters of the same paragraph before the cursor (so ranking can consider context; never read in password fields) are processed only by the on-device model — never sent anywhere or stored. You can delete the model or turn the feature off at any time in ⚙.</li>
+    <li>The HarmonyOS version currently does not offer AI candidate ranking or AI fix (removed in 2.0.0 per app store review requirements); this policy will be updated first if it returns.</li>
   </ul>
 
   <h2>Data stored locally on your device</h2>
@@ -176,7 +172,7 @@
     <li><strong>Clipboard access</strong>: only when you actively copy/paste; content never leaves the device</li>
     <li><strong>Photo access</strong>: only when you tap "Choose background", via the system photo picker for a single image (you may first pick an album/folder to narrow it down); no bulk access or scanning of your photo content</li>
     <li><strong>Microphone access</strong>: used only while you're actively tapping the voice input button, to upload speech to Huawei's cloud for recognition; the microphone is never accessed when Voice Input is not in use</li>
-    <li><strong>Network</strong>: the IME declares no network permission (ohos.permission.INTERNET). Voice Input's network access is handled by the system speech service; you download the AI model yourself with a browser and import it</li>
+    <li><strong>Network</strong>: the IME declares no network permission (ohos.permission.INTERNET). Voice Input's network access is handled by the system speech service</li>
   </ul>
 
   <h2>About "Full Experience Mode"</h2>
