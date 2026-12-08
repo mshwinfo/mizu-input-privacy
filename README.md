@@ -1,0 +1,9 @@
+# 謎之輸入法 安卓測試版 APK
+
+這個分支只放安卓測試版的安裝檔（APK）。下載頁：https://mshwinfo.github.io/mizu-input-privacy/downloads/#android
+
+| 版本 | 檔案 | SHA-256 |
+|---|---|---|
+| A145（0.1.153-test，2026-12-08） | [mizu-input-A145.apk](https://github.com/mshwinfo/mizu-input-privacy/raw/android-apk/mizu-input-A145.apk) | `5463e98b6ccfb7edfe6a3de315cfecfba9cc7fe98849bd7b2b169b4c935fbd8c` |
+
+新版下載後直接安裝即可覆蓋更新（同一把簽章），設定與學習資料都會保留。
