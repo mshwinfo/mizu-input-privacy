@@ -4,7 +4,8 @@
 
 | 版本 | 檔案 | SHA-256 |
 |---|---|---|
-| A146（0.1.154-test，2026-12-08） | [mizu-input-A146.apk](https://github.com/mshwinfo/mizu-input-privacy/raw/android-apk/mizu-input-A146.apk) | `b0c1542b9127a7828ab95bbaf56babfe755670ec7b44b237e4c98f06a6982553` |
+| A147（0.1.155-test，2026-12-08） | [mizu-input-A147.apk](https://github.com/mshwinfo/mizu-input-privacy/raw/android-apk/mizu-input-A147.apk) | `a21818618f694f77b2c89cee3cf097ebca318c9acd66c6c2779cca8eaf37758f` |
+| A146（0.1.154-test，2026-12-08） | mizu-input-A146.apk（已下架） | `b0c1542b9127a7828ab95bbaf56babfe755670ec7b44b237e4c98f06a6982553` |
 | A145（0.1.153-test，2026-12-08） | mizu-input-A145.apk（已下架） | `5463e98b6ccfb7edfe6a3de315cfecfba9cc7fe98849bd7b2b169b4c935fbd8c` |
 
 新版下載後直接安裝即可覆蓋更新（同一把簽章），設定與學習資料都會保留。
