@@ -4,7 +4,8 @@
 
 | 版本 | 檔案 | SHA-256 |
 |---|---|---|
-| A163（0.1.171-test，2027-01-01） | [mizu-input-A163.apk](https://github.com/mshwinfo/mizu-input-privacy/raw/android-apk/mizu-input-A163.apk) | `ccd6592152ea7fca932a9842b1d9816bd54cdcdbb4ada16750b190a058cafde0` |
+| A164（0.1.172-test，2027-01-01） | [mizu-input-A164.apk](https://github.com/mshwinfo/mizu-input-privacy/raw/android-apk/mizu-input-A164.apk) | `6fef9423e8191c22c93947677011d218aa7697710563592d9cb55c11b6a7d747` |
+| A163（0.1.171-test，2027-01-01） | mizu-input-A163.apk（已下架） | `ccd6592152ea7fca932a9842b1d9816bd54cdcdbb4ada16750b190a058cafde0` |
 | A162（0.1.170-test，2027-01-01） | mizu-input-A162.apk（已下架） | `6d1b5c35e8ba1e3b7a2822b110f8a63d76b5689c518037876cd0405c0634ad86` |
 | A161（0.1.169-test，2027-01-01） | mizu-input-A161.apk（已下架） | `07f99003132611f06faf91c5863af14b15e99981d41bc9326f33aca6d9f61e93` |
 | A160（0.1.168-test，2027-01-01） | mizu-input-A160.apk（已下架） | `d841339f8098723e333a025418632ccea4960164919928fb3ae33ff4f2220c0f` |
